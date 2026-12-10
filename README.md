@@ -1,6 +1,6 @@
 # DataViz 
 
-A modern, full-stack data analysis application built with Django, React, and advanced data processing capabilities. Upload, analyze, and visualize your datasets with AI-powered insights.
+A modern, full-stack data analysis application built with Django, React, and advanced data processing capabilities. Upload, analyze, and visualize your datasets with automated analysis insights.
 
 ![Status](https://img.shields.io/badge/status-active-success.svg)
 ![Python](https://img.shields.io/badge/python-3.9+-blue.svg)
