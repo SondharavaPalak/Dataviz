@@ -15,7 +15,7 @@ A modern, full-stack data analysis application built with Django, React, and adv
 - **📊 Dataset Upload & Management** - Upload CSV files with automatic validation
 - **🔍 Advanced Data Analysis** - Perform statistical analysis and data exploration
 - **📈 Interactive Visualizations** - Generate graphs and visual reports
-- **🤖 AI-Powered Insights** - Get intelligent analysis recommendations
+- **📝 Automated Analysis Summary – Generate detailed summaries of preprocessing operations, including missing-value handling, duplicate removal, data type conversions, and outlier treatment.
 - **🔄 Async Processing** - Handle large files with background tasks using Celery
 - **👤 User Authentication** - Secure JWT-based authentication
 - **📱 Responsive UI** - Modern React frontend with smooth animations
